@@ -7409,9 +7409,7 @@ A05737;Ectopsocus strauchi;;Insectos;escarabajo;;;;;;;;;;NE
 A06251;Ectopsocus vachoni;;Insectos;escarabajo;;;;;;;;;;NE
 A00346;Ectroma insigne;;Insectos;hormiga;;;;;;;;;;NE
 A07737;Ectroma koponeni;;Insectos;hormiga;;;;;;;;;;NE
-A07374;Eilema albicosta;;Insectos;mariposa;;;;;;;;;;NE
-A00319;Eilema albicosta albicosta;Polilla albicosta común;Insectos;mariposa;;;;;;;;;;
-A00330;Eilema albicosta witti;Polilla albicosta de Tenerife;Insectos;mariposa;;;;;;;;;;NE
+A07374;Eilema albicosta;Polilla albicosta;Insectos;mariposa;;;;;;;;;;NE
 A04491;Elachertus fenestratus;;Insectos;hormiga;;;;;;;;;;NE
 A00417;Elachertus isadas;;Insectos;hormiga;;;;;;;;;;NE
 A00418;Elachertus lasiodermae;;Insectos;hormiga;;;;;;;;;;NE
@@ -18687,7 +18685,7 @@ F01118;Solanum giganteum;Jurubeba gigante;Plantas con flor;planta;;;;;;;;;;LC
 F01120;Solanum laxum;Enredadera de papa;Plantas con flor;trepadora;;;;;;;;;;NE
 F01121;Solanum lidii;Pimentero de Temisas;Plantas con flor;arbusto;;0.7;altura;Centinela (claves de identificación);;;;;Perenne;CR
 F01104;Solanum lycopersicum;Tomatera;Plantas con flor;hierba;;2.5;altura;Wikipedia (es);;;;;Anual;NE
-F01123;Solanum marginatum;Tomatillo blanco;Plantas con flor;arbusto;;8.0;altura;Wikipedia (es);;;;;Perenne;LC
+F01123;Solanum marginatum;Tomatillo blanco;Plantas con flor;arbusto;;1.8;altura;Wikipedia (es);;;;;Perenne;LC
 F01124;Solanum mauritianum;Tomatillo de Mauricio;Plantas con flor;árbol;;10.0;altura;Wikipedia (es);;;;;Perenne;NE
 F01721;Solanum nava;Tomatillo de Nava;Plantas con flor;arbusto;;1.0;altura;Centinela (claves de identificación);;;;;Perenne;NE
 F01127;Solanum nigrum;Yerbamora negra;Plantas con flor;hierba;0.3;0.8;altura;Wikipedia (es);;;;;Anual;NE
@@ -18928,7 +18926,7 @@ E06805;Turnera ulmifolia;;Plantas con flor;planta;;;;;;;;;;LC
 F01857;Typha domingensis;Anea;Plantas con flor;hierba;;2.5;altura;Wikipedia (es);;;;;Perenne;LC
 F02279;Ulex europaeus;Tojo;Plantas con flor;arbusto;;;;;;;;;Perenne;LC
 F00643;Ulex europaeus subsp. europaeus;Tojo;Plantas con flor;arbusto;;;;;;;;;Perenne;LC
-F00330;Ulmus minor;Olmo común;Plantas con flor;árbol;;40.0;altura;Wikipedia (es);;;;;Perenne;DD
+F00330;Ulmus minor;Olmo común;Plantas con flor;planta;;;;;;;;;;DD
 F00429;Umbilicus gaditanus;Sombrerillo común;Plantas con flor;planta;;;;;;;;;;NE
 F00428;Umbilicus heylandianus;Sombrerillo de cumbre;Plantas con flor;arbusto;;0.8;altura;Wikipedia (es);;;;;;NE
 E06945;Urochloa mutica;;Plantas con flor;planta;;;;;;;;;;LC

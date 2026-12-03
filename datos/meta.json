@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-11-22T05:01:06+00:00",
- "taxones": 19094,
+ "actualizado": "2026-12-03T04:42:52+00:00",
+ "taxones": 19092,
  "porGrupo": {
   "Anfibios": 3,
   "Anélidos": 712,
@@ -11,7 +11,7 @@
   "Equinodermos": 183,
   "Esponjas": 208,
   "Helechos": 85,
-  "Insectos": 7628,
+  "Insectos": 7626,
   "Mamíferos": 68,
   "Miriápodos": 147,
   "Moluscos": 2242,
@@ -22,8 +22,8 @@
  },
  "errores": [],
  "fichasPendientes": 0,
- "fichasDescargadas": 3003,
- "peticiones": 3071,
+ "fichasDescargadas": 0,
+ "peticiones": 54,
  "islas": {
   "H": "El Hierro",
   "P": "La Palma",
@@ -45,15 +45,15 @@
   "Centinela": "https://www.biodiversidadcanarias.es/centinela"
  },
  "enriquecido": {
-  "fecha": "2026-11-23T02:39:13+00:00",
+  "fecha": "2026-12-03T06:11:30+00:00",
   "conDato": {
-   "uicn": 18312,
-   "tamano": 2455,
+   "uicn": 18311,
+   "tamano": 2454,
    "peso": 490,
    "longevidad": 425,
-   "ciclo": 1233
+   "ciclo": 1232
   },
-  "taxones": 19094,
+  "taxones": 19092,
   "uicnPorCategoria": {
    "EX": 1,
    "EW": 0,
@@ -63,21 +63,21 @@
    "NT": 134,
    "LC": 1836,
    "DD": 183,
-   "NE": 15778
+   "NE": 15777
   }
  },
  "fotos": {
-  "fecha": "2026-11-23",
-  "con_fotos_libres": 10678,
+  "fecha": "2026-12-03",
+  "con_fotos_libres": 10676,
   "sin_biota_completadas": 5863,
-  "commons": 7242,
-  "inaturalist": 9588,
+  "commons": 7240,
+  "inaturalist": 9586,
   "evc": 2608,
   "sin_fotos_biota": 12188,
   "pendientes_inat": 0
  },
  "rasgos": {
-  "fecha": "2026-11-23",
+  "fecha": "2026-12-03",
   "mundo": 2691,
   "etimologia": 1257,
   "con_rasgos": 3786,
@@ -90,7 +90,7 @@
   "FishBase": 6477
  },
  "conservacion": {
-  "fecha": "2026-11-23",
+  "fecha": "2026-12-03",
   "art17": 77,
   "natura2000": 195,
   "introduccion": 161,
@@ -98,13 +98,13 @@
   "tallaMinima": 28
  },
  "registros": {
-  "fecha": "2026-11-23",
-  "altitud": 3719,
+  "fecha": "2026-12-03",
+  "altitud": 3718,
   "primerRegistro": 1191,
   "pendientes": 0
  },
  "sonidos": {
-  "fecha": "2026-11-23",
+  "fecha": "2026-12-03",
   "con_sonido": 366,
   "xeno_canto": true,
   "pendientes": 0
